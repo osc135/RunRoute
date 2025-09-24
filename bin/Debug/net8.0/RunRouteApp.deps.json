@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RunRouteApp/1.0.0": {
+        "runtime": {
+          "RunRouteApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RunRouteApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

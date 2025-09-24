@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RunRouteApp", "RunRouteApp.csproj", "{3F5527F1-99DD-0E1D-AF60-25476C7980FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F5527F1-99DD-0E1D-AF60-25476C7980FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F5527F1-99DD-0E1D-AF60-25476C7980FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F5527F1-99DD-0E1D-AF60-25476C7980FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F5527F1-99DD-0E1D-AF60-25476C7980FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {781717FE-41F7-44CB-B220-B4E37982C558}
+	EndGlobalSection
+EndGlobal
